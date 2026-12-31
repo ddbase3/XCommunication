@@ -1,0 +1,14 @@
+{
+	"manifestVersion": 1,
+	"name": "XCommunication",
+	"namespace": "Base3\\XCommunication",
+	"version": "5.1.5",
+	"description": "X API v2 publishing with OAuth 2.0 user authorization.",
+	"license": "GPL-3.0-or-later",
+	"repository": "https://github.com/ddbase3/XCommunication",
+	"dependencies": {
+		"CommunicationFoundation": ">=5.7.0",
+		"CoreFoundation": ">=5.0.0",
+		"CredentialFoundation": ">=5.1.0"
+	}
+}

@@ -1,0 +1,26 @@
+{
+	"name": "base3/x-communication",
+	"description": "X API v2 publishing for BASE3 using OAuth 2.0 PKCE.",
+	"type": "library",
+	"require": {
+		"php": ">=8.1",
+		"ext-mbstring": "*",
+		"guzzlehttp/guzzle": "^7.9"
+	},
+	"autoload": {
+		"psr-4": {
+			"Base3\\XCommunication\\": "src/"
+		}
+	},
+	"authors": [
+		{
+			"name": "Daniel Dahme",
+			"email": "info@base3.de"
+		}
+	],
+	"minimum-stability": "stable",
+	"prefer-stable": true,
+	"_base3": {
+		"merge": true
+	}
+}
