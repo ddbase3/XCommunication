@@ -25,3 +25,6 @@ deletion is separately requested; third-party copies may remain. Verify
 actual deployment logging, backup retention and revocation.
 
 Declared text limits introduce no new credentials, storage or external data transfer.
+
+The caption/hashtag paragraph separator changes text formatting only; it
+adds no fields, persistence, recipients or external data processing.

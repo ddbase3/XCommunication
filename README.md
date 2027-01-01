@@ -82,3 +82,7 @@ code-point upper bounds for individual title/caption fields, and a combined
 280 weighted-character budget. The provider continues to validate the
 assembled post using its conservative weighted count. Separate language and
 media-title fields are unsupported.
+
+Appended hashtags are separated from preceding post text by one blank line.
+The full composed text, including both newlines, is checked against the
+platform limit. A hashtag-only post has no leading blank line.

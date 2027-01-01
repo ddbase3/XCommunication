@@ -196,8 +196,11 @@ final class XPublisher extends AbstractCommunicationPublisher {
 			if (!preg_match('/^[\p{L}\p{M}\p{N}_]+$/uD', $tag)) throw new CommunicationValidationException('publishing_x_invalid_hashtag');
 			$tags[mb_strtolower($tag, 'UTF-8')] ??= '#' . $tag;
 		}
-		if ($tags !== []) $lines[] = implode(' ', $tags);
 		$text = implode("\n", $lines);
+		if ($tags !== []) {
+			$text = rtrim($text, "\r\n");
+			$text .= ($text === '' ? '' : "\n\n") . implode(' ', $tags);
+		}
 		if (!mb_check_encoding($text, 'UTF-8') || preg_match('/[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/', $text)
 			|| $this->weightedLength($text) > self::MAX_POST_TEXT_LENGTH) throw new CommunicationValidationException('publishing_x_text_too_long_or_invalid');
 		return $text;

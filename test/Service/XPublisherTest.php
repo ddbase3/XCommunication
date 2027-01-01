@@ -74,7 +74,7 @@ final class XPublisherTest extends TestCase {
 		self::assertSame(['id' => $media, 'metadata' => ['alt_text' => ['text' => 'Photo description']]],
 			json_decode((string)$this->history[2]['request']->getBody(), true));
 		$create = json_decode((string)$this->history[3]['request']->getBody(), true);
-		self::assertSame("🩰 Example\n#balletphotography #ballerina #ballet", $create['text']);
+		self::assertSame("🩰 Example\n\n#balletphotography #ballerina #ballet", $create['text']);
 		self::assertSame([$media], $create['media']['media_ids']);
 		$post = ['id' => $id, 'author_id' => $this->target->externalId];
 		$this->mock->append($this->me(), $this->response(200, $post), $this->me(), $this->response(200, $post), $this->response(200, ['deleted' => true]));
